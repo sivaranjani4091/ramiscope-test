@@ -1,0 +1,31 @@
+<form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+
+  <input type="hidden" formControlName="id">
+
+  <div>
+    <label>Name</label>
+    <input formControlName="name">
+    <small *ngIf="userForm.get('name')?.invalid && userForm.get('name')?.touched">
+      Name is required
+    </small>
+  </div>
+
+  <div>
+    <label>User Name</label>
+    <input formControlName="username">
+     <small *ngIf="userForm.get('username')?.invalid && userForm.get('username')?.touched">
+      user Name is required
+    </small>
+  </div>
+
+  <div>
+    <label>Email</label>
+    <input formControlName="email">
+    <small *ngIf="userForm.get('email')?.touched && userForm.get('email')?.errors?.['invalidEmailFormat']">
+      Email is invalid
+    </small>
+
+  </div>
+
+  <button type="submit" [disabled]="userForm.invalid">Save</button>
+</form>

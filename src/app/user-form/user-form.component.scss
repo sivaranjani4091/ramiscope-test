@@ -1,0 +1,78 @@
+/* Container */
+form {
+  max-width: 450px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Form Group */
+div {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* Input Fields */
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.2s ease-in-out;
+}
+
+/* Focus effect */
+input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+}
+
+/* Error message styling */
+small {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+/* Highlight invalid fields */
+input.ng-invalid.ng-touched {
+  border-color: #d32f2f;
+  background: #ffe6e6;
+}
+
+/* Button */
+button {
+  background: rgba(0, 3, 219, 0.97);
+  color: white;
+  padding: 10px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+/* Disabled button */
+button:disabled {
+  background: rgba(0, 3, 219, 0.97);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Hover effect */
+button:not(:disabled):hover {
+  background: rgba(0, 3, 219, 0.97);
+}
